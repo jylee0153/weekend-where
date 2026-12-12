@@ -21,7 +21,7 @@ body {
 }
 
 .wrap {
-  width: min(1080px, 100% - 32px);
+  width: min(960px, 100% - 32px);
   margin-inline: auto;
 }
 
@@ -74,8 +74,7 @@ main { padding: 28px 0 8px; }
   color: #fff;
 }
 .chip:focus-visible,
-.card a:focus-visible,
-.card .show-map:focus-visible {
+.card a:focus-visible {
   outline: 3px solid var(--blue-900);
   outline-offset: 2px;
 }
@@ -86,79 +85,30 @@ main { padding: 28px 0 8px; }
 }
 .status.error { color: #b3261e; }
 
-/* 카드 목록 + 지도 */
-.layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 20px;
-}
-.map-box {
-  order: -1;
-  margin-top: 24px;
-}
-.map {
-  height: 300px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--blue-100);
-  overflow: hidden;
-}
-.map-note {
-  margin: 8px 0 0;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-.map-note:empty { display: none; }
-
-@media (min-width: 860px) {
-  .layout {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-    align-items: start;
-  }
-  .map-box {
-    order: 0;
-    position: sticky;
-    top: 16px;
-  }
-  .map { height: min(560px, 78vh); }
-}
-
 /* 장소 카드 */
 .cards {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 14px;
-  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }
 .card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 16px 18px;
+  gap: 10px;
+  padding: 18px;
   background: #fff;
   border: 1px solid var(--line);
   border-top: 4px solid var(--blue-600);
   border-radius: var(--radius);
   box-shadow: 0 2px 8px rgba(21, 83, 199, 0.07);
-  transition: box-shadow 0.15s, border-color 0.15s, background 0.15s;
-}
-.card.active {
-  background: var(--blue-100);
-  border-color: var(--blue-600);
-  box-shadow: 0 4px 14px rgba(21, 83, 199, 0.22);
 }
 .card h3 {
   margin: 0;
   font-size: 1.15rem;
   color: var(--blue-900);
-}
-.card .region {
-  margin-left: 8px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--muted);
 }
 .kind {
   align-self: flex-start;
@@ -169,48 +119,16 @@ main { padding: 28px 0 8px; }
   background: var(--blue-100);
   border-radius: 999px;
 }
-.card.active .kind { background: #fff; }
 .card p {
   margin: 0;
+  flex: 1;
   color: var(--ink);
 }
-.card-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  align-items: center;
-}
-.card a,
-.card .show-map {
-  font: inherit;
+.card a {
+  align-self: flex-start;
   font-size: 0.88rem;
   color: var(--blue-700);
 }
-.card .show-map {
-  padding: 0;
-  border: 0;
-  background: none;
-  font-weight: 600;
-  cursor: pointer;
-  text-decoration: underline;
-}
-
-/* 지도 핀: 앱 대표 색(파란색)과 맞춤 */
-.pin {
-  width: 22px;
-  height: 22px;
-  background: var(--blue-600);
-  border: 3px solid #fff;
-  border-radius: 50% 50% 50% 0;
-  transform: rotate(-45deg);
-  box-shadow: 0 2px 6px rgba(11, 58, 140, 0.5);
-}
-.pin.active {
-  background: var(--blue-900);
-  transform: rotate(-45deg) scale(1.3);
-}
-.leaflet-popup-content { font-family: inherit; }
-.leaflet-popup-content strong { color: var(--blue-900); }
 
 .footer {
   padding: 28px 0 40px;

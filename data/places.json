@@ -1,18 +1,11 @@
 {
-  "regions": [
-    "서울",
-    "부산",
-    "강릉",
-    "제주도"
-  ],
+  "regions": ["서울", "부산", "강릉", "제주도"],
   "places": [
     {
       "region": "서울",
       "name": "경복궁",
       "desc": "서울을 대표하는 5대 고궁 가운데 한 곳",
       "kind": "궁궐",
-      "lat": 37.5796,
-      "lng": 126.977,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -20,8 +13,6 @@
       "name": "창덕궁",
       "desc": "서울 5대 고궁에 꼽히는 조선의 궁궐",
       "kind": "궁궐",
-      "lat": 37.5826,
-      "lng": 126.991,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -29,8 +20,6 @@
       "name": "국립중앙박물관",
       "desc": "서울을 대표하는 국립 박물관",
       "kind": "박물관",
-      "lat": 37.5239,
-      "lng": 126.9803,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -38,8 +27,6 @@
       "name": "N서울타워",
       "desc": "서울 도심을 내려다보는 대표 전망 명소",
       "kind": "전망대",
-      "lat": 37.5512,
-      "lng": 126.9882,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -47,8 +34,6 @@
       "name": "한강공원",
       "desc": "한강변에서 산책과 휴식을 즐기는 공원",
       "kind": "공원",
-      "lat": 37.5284,
-      "lng": 126.9326,
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
@@ -56,8 +41,6 @@
       "name": "해운대해수욕장",
       "desc": "부산 하면 가장 먼저 떠오르는 대표 해변",
       "kind": "해변",
-      "lat": 35.1587,
-      "lng": 129.1604,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -65,8 +48,6 @@
       "name": "태종대",
       "desc": "해안 절경으로 이름난 부산의 대표 명승지",
       "kind": "해안절경",
-      "lat": 35.0512,
-      "lng": 129.087,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -74,8 +55,6 @@
       "name": "감천문화마을",
       "desc": "'부산의 마추픽추'로 불리는 언덕 마을",
       "kind": "마을",
-      "lat": 35.0976,
-      "lng": 129.0106,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -83,8 +62,6 @@
       "name": "송도해수욕장",
       "desc": "대한민국 제1호 해수욕장, 해상케이블카 명소",
       "kind": "해변",
-      "lat": 35.0762,
-      "lng": 129.0176,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -92,8 +69,6 @@
       "name": "자갈치시장",
       "desc": "'오이소, 보이소, 사이소' 정겨운 부산 대표 시장",
       "kind": "시장",
-      "lat": 35.0967,
-      "lng": 129.0306,
       "source": "https://www.wikitree.co.kr/articles/393423"
     },
     {
@@ -101,8 +76,6 @@
       "name": "오죽헌",
       "desc": "율곡 이이와 신사임당이 태어난 집",
       "kind": "고택",
-      "lat": 37.7792,
-      "lng": 128.8786,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     },
     {
@@ -110,8 +83,6 @@
       "name": "안목커피거리",
       "desc": "바다를 마주한 카페거리로 유명한 해변",
       "kind": "카페거리",
-      "lat": 37.7727,
-      "lng": 128.9476,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     },
     {
@@ -119,8 +90,6 @@
       "name": "주문진항",
       "desc": "수산시장이 함께 있는 활기찬 동해안 항구",
       "kind": "항구",
-      "lat": 37.8934,
-      "lng": 128.827,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     },
     {
@@ -128,8 +97,6 @@
       "name": "강문해변",
       "desc": "일출을 보기 좋은 강릉 중심부의 해변",
       "kind": "해변",
-      "lat": 37.7935,
-      "lng": 128.917,
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
     }
   ]
