@@ -26,6 +26,9 @@ async function main() {
     for (const key of ["region", "name", "desc"]) {
       if (typeof p[key] !== "string" || p[key].trim() === "") fail(`${label}: ${key} 가 없거나 비어 있어요.`);
     }
+    if (typeof p.desc === "string" && [...p.desc].length > 30) {
+      fail(`${label}: desc 는 30자 이하여야 해요. (지금 ${[...p.desc].length}자)`);
+    }
     if (typeof p.region === "string" && !regions.includes(p.region)) {
       fail(`${label}: region "${p.region}" 이(가) regions 목록에 없어요.`);
     }
@@ -43,16 +46,36 @@ async function main() {
     }
   });
 
+  // 장소가 하나도 없는 지역이 없는지
+  for (const r of regions) {
+    if (!places.some((p) => p.region === r)) fail(`지역 "${r}" 에 장소가 하나도 없어요.`);
+  }
+
   // 이미지 주소가 실제로 이미지로 열리는지 확인
-  for (const { label, url } of imageChecks) {
-    try {
-      const res = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(15000) });
-      const type = res.headers.get("content-type") || "";
-      if (!res.ok) fail(`${label}: image 주소가 열리지 않아요 (HTTP ${res.status}): ${url}`);
-      else if (!type.startsWith("image/")) fail(`${label}: image 주소가 이미지가 아니에요 (${type || "형식 없음"}): ${url}`);
-    } catch (e) {
-      fail(`${label}: image 주소를 열 수 없어요 (${e.message}): ${url}`);
+  // 서버가 너무 빠르다고 막지(429) 않도록 5개씩 나눠서, 막히면 잠시 기다렸다 다시 시도
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  async function checkImage({ label, url }) {
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try {
+        const res = await fetch(url, {
+          redirect: "follow",
+          headers: { "User-Agent": "weekend-where-data-check/1.0 (GitHub Actions)" },
+          signal: AbortSignal.timeout(20000),
+        });
+        if (res.status === 429 || res.status >= 500) { await sleep(2000 * (attempt + 1)); continue; }
+        const type = res.headers.get("content-type") || "";
+        if (!res.ok) return fail(`${label}: image 주소가 열리지 않아요 (HTTP ${res.status}): ${url}`);
+        if (!type.startsWith("image/")) return fail(`${label}: image 주소가 이미지가 아니에요 (${type || "형식 없음"}): ${url}`);
+        return;
+      } catch (e) {
+        if (attempt === 3) return fail(`${label}: image 주소를 열 수 없어요 (${e.message}): ${url}`);
+        await sleep(1500);
+      }
     }
+    fail(`${label}: image 주소가 계속 응답하지 않아요 (잠시 뒤 다시 시도): ${url}`);
+  }
+  for (let i = 0; i < imageChecks.length; i += 5) {
+    await Promise.all(imageChecks.slice(i, i + 5).map(checkImage));
   }
 
   if (errors.length) {
