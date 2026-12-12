@@ -1,0 +1,103 @@
+{
+  "regions": ["서울", "부산", "강릉", "제주도"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "서울을 대표하는 5대 고궁 가운데 한 곳",
+      "kind": "궁궐",
+      "source": "https://www.wikitree.co.kr/articles/1022222"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "서울 5대 고궁에 꼽히는 조선의 궁궐",
+      "kind": "궁궐",
+      "source": "https://www.wikitree.co.kr/articles/1022222"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "서울을 대표하는 국립 박물관",
+      "kind": "박물관",
+      "source": "https://www.wikitree.co.kr/articles/1022222"
+    },
+    {
+      "region": "서울",
+      "name": "N서울타워",
+      "desc": "서울 도심을 내려다보는 대표 전망 명소",
+      "kind": "전망대",
+      "source": "https://www.wikitree.co.kr/articles/1022222"
+    },
+    {
+      "region": "서울",
+      "name": "한강공원",
+      "desc": "한강변에서 산책과 휴식을 즐기는 공원",
+      "kind": "공원",
+      "source": "https://www.wikitree.co.kr/articles/1022222"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "부산 하면 가장 먼저 떠오르는 대표 해변",
+      "kind": "해변",
+      "source": "https://www.wikitree.co.kr/articles/393423"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "해안 절경으로 이름난 부산의 대표 명승지",
+      "kind": "해안절경",
+      "source": "https://www.wikitree.co.kr/articles/393423"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "'부산의 마추픽추'로 불리는 언덕 마을",
+      "kind": "마을",
+      "source": "https://www.wikitree.co.kr/articles/393423"
+    },
+    {
+      "region": "부산",
+      "name": "송도해수욕장",
+      "desc": "대한민국 제1호 해수욕장, 해상케이블카 명소",
+      "kind": "해변",
+      "source": "https://www.wikitree.co.kr/articles/393423"
+    },
+    {
+      "region": "부산",
+      "name": "자갈치시장",
+      "desc": "'오이소, 보이소, 사이소' 정겨운 부산 대표 시장",
+      "kind": "시장",
+      "source": "https://www.wikitree.co.kr/articles/393423"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이와 신사임당이 태어난 집",
+      "kind": "고택",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+    },
+    {
+      "region": "강릉",
+      "name": "안목커피거리",
+      "desc": "바다를 마주한 카페거리로 유명한 해변",
+      "kind": "카페거리",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+    },
+    {
+      "region": "강릉",
+      "name": "주문진항",
+      "desc": "수산시장이 함께 있는 활기찬 동해안 항구",
+      "kind": "항구",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+    },
+    {
+      "region": "강릉",
+      "name": "강문해변",
+      "desc": "일출을 보기 좋은 강릉 중심부의 해변",
+      "kind": "해변",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+    }
+  ]
+}

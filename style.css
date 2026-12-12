@@ -1,0 +1,137 @@
+:root {
+  --blue-900: #0b3a8c;
+  --blue-700: #1553c7;
+  --blue-600: #1d63e0;
+  --blue-100: #e3eeff;
+  --blue-50: #f3f8ff;
+  --ink: #17233b;
+  --muted: #5a6882;
+  --line: #d5e0f3;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--blue-50);
+  line-height: 1.6;
+}
+
+.wrap {
+  width: min(960px, 100% - 32px);
+  margin-inline: auto;
+}
+
+/* 맨 위 소개 영역 */
+.hero {
+  background: linear-gradient(135deg, var(--blue-700), var(--blue-600));
+  color: #fff;
+  padding: 44px 0 36px;
+}
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  letter-spacing: -0.02em;
+}
+.intro {
+  margin: 0;
+  font-size: clamp(1rem, 2.6vw, 1.2rem);
+  opacity: 0.92;
+}
+
+main { padding: 28px 0 8px; }
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  color: var(--blue-900);
+}
+
+/* 지역 선택 버튼 */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.chip {
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: 1.5px solid var(--blue-600);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--blue-700);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+}
+.chip:hover { background: var(--blue-100); }
+.chip:active { transform: scale(0.97); }
+.chip[aria-pressed="true"] {
+  background: var(--blue-600);
+  color: #fff;
+}
+.chip:focus-visible,
+.card a:focus-visible {
+  outline: 3px solid var(--blue-900);
+  outline-offset: 2px;
+}
+
+.status {
+  margin: 24px 0 12px;
+  color: var(--muted);
+}
+.status.error { color: #b3261e; }
+
+/* 장소 카드 */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--blue-600);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(21, 83, 199, 0.07);
+}
+.card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--blue-900);
+}
+.kind {
+  align-self: flex-start;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--blue-700);
+  background: var(--blue-100);
+  border-radius: 999px;
+}
+.card p {
+  margin: 0;
+  flex: 1;
+  color: var(--ink);
+}
+.card a {
+  align-self: flex-start;
+  font-size: 0.88rem;
+  color: var(--blue-700);
+}
+
+.footer {
+  padding: 28px 0 40px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
