@@ -36,11 +36,21 @@
   <main class="wrap">
     <section class="filters" aria-label="찾기 조건">
       <div class="searchbar">
-        <input id="search" type="search" placeholder="장소나 종류로 검색 (예: 해변, 사찰, 시장)" aria-label="검색" autocomplete="off">
+        <input id="search" type="search" placeholder="장소·종류·테마로 검색 (예: 해변, 사찰, 힐링)" aria-label="검색" autocomplete="off">
         <button id="reset" type="button" class="reset" hidden>조건 지우기</button>
       </div>
       <h2 id="region-title" class="section-title">지역을 골라 보세요</h2>
       <div id="regions" class="chips" role="group" aria-label="지역 선택"></div>
+      <div id="theme-groups"></div>
+
+      <h2 class="section-title origin-title">어디서 출발해요?</h2>
+      <div class="origin-row">
+        <button id="locate" type="button" class="chip">📍 내 위치로 보기</button>
+        <select id="origin-select" aria-label="출발 지역 직접 고르기">
+          <option value="">출발 지역 직접 고르기</option>
+        </select>
+      </div>
+      <p id="origin-note" class="origin-note" aria-live="polite"></p>
     </section>
 
     <section aria-live="polite">
@@ -55,6 +65,7 @@
   </footer>
 
   <script src="art.js"></script>
+  <script src="transport.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

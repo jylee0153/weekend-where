@@ -105,6 +105,35 @@ main { padding: 28px 0 8px; }
   cursor: pointer;
   white-space: nowrap;
 }
+.theme-group { margin-top: 18px; }
+.origin-title { margin-top: 22px; }
+.origin-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.origin-row select {
+  font: inherit;
+  padding: 10px 14px;
+  border: 1.5px solid var(--accent-600);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-700);
+  max-width: 100%;
+}
+.origin-note { margin: 8px 0 0; font-size: 0.88rem; color: var(--muted); min-height: 1.2em; }
+
+/* 교통수단별 소요시간 */
+.trip {
+  padding: 10px 12px;
+  background: var(--accent-100);
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+.trip p { margin: 0; }
+.trip-head { font-weight: 600; color: var(--accent-900); }
+.trip-list { list-style: none; margin: 6px 0; padding: 0; display: grid; gap: 2px; }
+.trip-list li { display: flex; justify-content: space-between; gap: 10px; }
+.trip-list strong { color: var(--accent-900); white-space: nowrap; }
+.trip-note { font-size: 0.78rem; color: var(--muted); }
+.trip-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
+.trip-links a { font-size: 0.85rem; color: var(--accent-700); }
 .meta { display: flex; flex-wrap: wrap; gap: 6px; }
 .region {
   align-self: flex-start;

@@ -20,6 +20,7 @@ async function main() {
   const regions = Array.isArray(data.regions) ? data.regions : [];
   const places = Array.isArray(data.places) ? data.places : [];
 
+  const allThemes = (Array.isArray(data.themeGroups) ? data.themeGroups : []).flatMap((g) => g.themes || []);
   const imageChecks = [];
   places.forEach((p, i) => {
     const label = `places[${i}] ${p && p.name ? "(" + p.name + ")" : ""}`.trim();
@@ -31,6 +32,17 @@ async function main() {
     }
     if (typeof p.region === "string" && !regions.includes(p.region)) {
       fail(`${label}: region "${p.region}" 이(가) regions 목록에 없어요.`);
+    }
+    // 좌표(교통 소요시간 계산용)가 있으면 우리나라 안에 있는 숫자인지
+    if ("lat" in p || "lng" in p) {
+      const ok = typeof p.lat === "number" && typeof p.lng === "number" &&
+        p.lat >= 33 && p.lat <= 38.7 && p.lng >= 124.5 && p.lng <= 131;
+      if (!ok) fail(`${label}: lat·lng 는 우리나라 안의 숫자여야 해요. (지금 ${p.lat}, ${p.lng})`);
+    }
+    // 테마가 있으면 themeGroups 에 정의된 이름만
+    if ("themes" in p) {
+      if (!Array.isArray(p.themes)) fail(`${label}: themes 는 목록이어야 해요.`);
+      else p.themes.forEach((t) => { if (!allThemes.includes(t)) fail(`${label}: themes 에 없는 테마 "${t}" 가 있어요.`); });
     }
     if ("indoor" in p && typeof p.indoor !== "boolean") {
       fail(`${label}: indoor 는 true 나 false 여야 해요. (지금 값: ${JSON.stringify(p.indoor)})`);
