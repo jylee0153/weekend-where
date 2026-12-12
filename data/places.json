@@ -1,33 +1,55 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주도"],
+  "regions": [
+    "서울",
+    "경기",
+    "인천",
+    "강원",
+    "충북",
+    "충남",
+    "세종",
+    "대전",
+    "전북",
+    "광주",
+    "전남",
+    "대구",
+    "경북",
+    "울산",
+    "부산",
+    "경남",
+    "제주도"
+  ],
   "places": [
     {
       "region": "서울",
       "name": "경복궁",
       "desc": "서울을 대표하는 5대 고궁 가운데 한 곳",
       "kind": "궁궐",
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "서울",
       "name": "창덕궁",
       "desc": "서울 5대 고궁에 꼽히는 조선의 궁궐",
       "kind": "궁궐",
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "서울을 대표하는 국립 박물관",
       "kind": "박물관",
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "서울",
       "name": "N서울타워",
       "desc": "서울 도심을 내려다보는 대표 전망 명소",
       "kind": "전망대",
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_Tower_%284394893276%29.jpg/500px-Seoul_Tower_%284394893276%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "서울",
@@ -37,25 +59,384 @@
       "source": "https://www.wikitree.co.kr/articles/1022222"
     },
     {
+      "region": "경기",
+      "name": "수원 화성",
+      "desc": "정조가 쌓은 세계유산 성곽, 성벽 따라 걷기 좋아요",
+      "kind": "성곽",
+      "source": "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%99%94%EC%84%B1",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bifyu_8.jpg/500px-Bifyu_8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "경기",
+      "name": "남한산성",
+      "desc": "서울 근교 산길로 걷는 세계유산 산성",
+      "kind": "산성",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%ED%95%9C%EC%82%B0%EC%84%B1",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Namhanssanseong.JPG/500px-Namhanssanseong.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "경기",
+      "name": "한국민속촌",
+      "desc": "조선시대 마을을 그대로 옮겨 놓은 곳",
+      "kind": "민속촌",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%86%8D%EC%B4%8C",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/TightropewalkerKoreanFolkVillage.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "region": "경기",
+      "name": "두물머리",
+      "desc": "두 강이 만나는 곳, 새벽 물안개로 유명",
+      "kind": "강변",
+      "source": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%AC%BC%EB%A8%B8%EB%A6%AC"
+    },
+    {
+      "region": "인천",
+      "name": "월미도",
+      "desc": "바다 바람 쐬며 놀이시설을 즐기는 곳",
+      "kind": "해변",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%AF%B8%EB%8F%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg/500px-%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "인천",
+      "name": "인천 차이나타운",
+      "desc": "짜장면의 고향, 붉은 거리와 골목 구경",
+      "kind": "거리",
+      "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C_%EC%B0%A8%EC%9D%B4%EB%82%98%ED%83%80%EC%9A%B4",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinatown%2C_incheon_20230430_002.jpg/500px-Chinatown%2C_incheon_20230430_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "인천",
+      "name": "강화도",
+      "desc": "역사 유적과 갯벌, 노을이 아름다운 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B0%95%ED%99%94%EB%8F%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ganghwa1.jpg/500px-Ganghwa1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "인천",
+      "name": "소래포구",
+      "desc": "싱싱한 해산물을 맛보는 수도권 어촌 포구",
+      "kind": "포구",
+      "source": "https://ko.wikipedia.org/wiki/%EC%86%8C%EB%9E%98%ED%8F%AC%EA%B5%AC",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sorae_History_Museum_191124005.jpg/500px-Sorae_History_Museum_191124005.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "오죽헌",
+      "desc": "율곡 이이와 신사임당이 태어난 집",
+      "kind": "고택",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/500px-Ojukheon_sarangchae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "안목커피거리",
+      "desc": "바다를 마주한 카페거리로 유명한 해변",
+      "kind": "카페거리",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg/500px-%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "주문진항",
+      "desc": "수산시장이 함께 있는 활기찬 동해안 항구",
+      "kind": "항구",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangneung-map.png/500px-Gangneung-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "강문해변",
+      "desc": "일출을 보기 좋은 강릉 중심부의 해변",
+      "kind": "해변",
+      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg/500px-%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "설악산",
+      "desc": "사계절 절경을 품은 대한민국 대표 명산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%95%85%EC%82%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Korea_Seoraksan.jpg/500px-Korea_Seoraksan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "강원",
+      "name": "남이섬",
+      "desc": "메타세쿼이아 길이 유명한 강 위의 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%9D%B4%EC%84%AC",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nami_island_winter.jpg/500px-Nami_island_winter.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충북",
+      "name": "단양 도담삼봉",
+      "desc": "남한강 위에 솟은 세 봉우리 명소",
+      "kind": "경승",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%8B%B4%EC%82%BC%EB%B4%89",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Korea-Danyang-Dodamsambong_3087-07.JPG/500px-Korea-Danyang-Dodamsambong_3087-07.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충북",
+      "name": "속리산",
+      "desc": "법주사를 품은 충북의 대표 명산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%86%8D%EB%A6%AC%EC%82%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg/500px-Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충북",
+      "name": "청남대",
+      "desc": "대통령 별장이었던 호숫가 정원",
+      "kind": "정원",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EB%82%A8%EB%8C%80",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG/500px-%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충남",
+      "name": "공주 공산성",
+      "desc": "백제의 옛 성곽, 금강 풍경과 함께 걷기",
+      "kind": "성곽",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%82%B0%EC%84%B1",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg/500px-%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충남",
+      "name": "대천해수욕장",
+      "desc": "보령 머드축제로 유명한 서해 대표 해변",
+      "kind": "해변",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Korea-Boryeong-Daecheon_Beach-01.jpg/500px-Korea-Boryeong-Daecheon_Beach-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충남",
+      "name": "외암민속마을",
+      "desc": "옛 돌담과 초가가 남은 아산의 전통마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EC%99%B8%EC%95%94%EB%AF%BC%EC%86%8D%EB%A7%88%EC%9D%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Oeam_Folk_Village_2010.JPG/500px-Oeam_Folk_Village_2010.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "충남",
+      "name": "안면도",
+      "desc": "소나무 숲과 노을 해변이 좋은 서해 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%A9%B4%EB%8F%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Taean-map.png/500px-Taean-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "세종",
+      "name": "세종호수공원",
+      "desc": "도심 한가운데 넓은 호수와 산책로",
+      "kind": "공원",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%A2%85%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sejong_lake_park_190609_17.jpg/500px-Sejong_lake_park_190609_17.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "세종",
+      "name": "국립세종수목원",
+      "desc": "실내 온실과 정원을 걷는 대형 수목원",
+      "kind": "수목원",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg/500px-%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대전",
+      "name": "한밭수목원",
+      "desc": "도심에서 만나는 큰 규모의 도시 수목원",
+      "kind": "수목원",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/ba/%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg/500px-%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대전",
+      "name": "대청호",
+      "desc": "호수 둘레길과 드라이브로 좋은 대형 호수",
+      "kind": "호수",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%AD%ED%98%B8",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Daecheong_Dam.jpg/500px-Daecheong_Dam.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대전",
+      "name": "계족산",
+      "desc": "황톳길 맨발 걷기로 유명한 대전의 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B3%84%EC%A1%B1%EC%82%B0"
+    },
+    {
+      "region": "전북",
+      "name": "전주 한옥마을",
+      "desc": "기와지붕 700여 채가 이어진 전통 마을",
+      "kind": "한옥",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG/500px-%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전북",
+      "name": "변산반도",
+      "desc": "바다와 산이 어우러진 서해안 절경",
+      "kind": "해안절경",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B3%80%EC%82%B0%EB%B0%98%EB%8F%84%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg/500px-Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전북",
+      "name": "내장산",
+      "desc": "단풍 명소로 손꼽히는 전북의 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%82%B4%EC%9E%A5%EC%82%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg/500px-%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "광주",
+      "name": "무등산",
+      "desc": "광주를 품은 산, 서석대 주상절리가 유명",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EB%AC%B4%EB%93%B1%EC%82%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gwangju_Mudeungsan.jpg/500px-Gwangju_Mudeungsan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "광주",
+      "name": "국립아시아문화전당",
+      "desc": "아시아 문화를 전시·공연으로 만나는 곳",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%95%84%EC%8B%9C%EC%95%84%EB%AC%B8%ED%99%94%EC%A0%84%EB%8B%B9"
+    },
+    {
+      "region": "광주",
+      "name": "양림동 역사문화마을",
+      "desc": "근대 건물과 골목 카페가 어우러진 마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EC%96%91%EB%A6%BC%EB%8F%99",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Namgu-gwangju-map.png/500px-Namgu-gwangju-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전남",
+      "name": "순천만",
+      "desc": "갈대밭과 철새를 만나는 대표 습지",
+      "kind": "습지",
+      "source": "https://ko.wikipedia.org/wiki/%EC%88%9C%EC%B2%9C%EB%A7%8C",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20181231_Suncheon_Bay_002.jpg/500px-20181231_Suncheon_Bay_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전남",
+      "name": "여수 오동도",
+      "desc": "동백나무 숲이 이어지는 바다 위 작은 섬",
+      "kind": "섬",
+      "source": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%8F%99%EB%8F%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Yeosu_Odongdo_20180929_002.jpg/500px-Yeosu_Odongdo_20180929_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전남",
+      "name": "담양 죽녹원",
+      "desc": "대나무 숲길을 천천히 걷는 곳",
+      "kind": "정원",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A3%BD%EB%85%B9%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Damyang_Jungnogwon_%281%29.jpg/500px-Damyang_Jungnogwon_%281%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "전남",
+      "name": "보성 녹차밭",
+      "desc": "끝없는 초록 차밭 풍경으로 유명한 곳",
+      "kind": "정원",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%84%B1%EA%B5%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Korea-Boseong-Green.tea-02.jpg/500px-Korea-Boseong-Green.tea-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대구",
+      "name": "팔공산",
+      "desc": "대구 시민이 즐겨 찾는 사찰 많은 명산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%ED%8C%94%EA%B3%B5%EC%82%B0",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg/500px-%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대구",
+      "name": "서문시장",
+      "desc": "대구를 대표하는 전통시장, 먹거리 구경",
+      "kind": "시장",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg/500px-10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "대구",
+      "name": "앞산",
+      "desc": "도심에서 케이블카로 오르는 전망 좋은 산",
+      "kind": "산",
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%9E%EC%82%B0_(%EB%8C%80%EA%B5%AC)"
+    },
+    {
+      "region": "경북",
+      "name": "불국사",
+      "desc": "신라 불교 예술의 정수, 세계유산 사찰",
+      "kind": "사찰",
+      "source": "https://ko.wikipedia.org/wiki/%EB%B6%88%EA%B5%AD%EC%82%AC",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "경북",
+      "name": "경주 첨성대",
+      "desc": "1,300년 넘은 동양 최고(最古) 천문대",
+      "kind": "유적",
+      "source": "https://ko.wikipedia.org/wiki/%EC%B2%A8%EC%84%B1%EB%8C%80",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/500px-Cheomseongdae-1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "경북",
+      "name": "안동 하회마을",
+      "desc": "낙동강이 감싸 도는 살아 있는 전통마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%8F%99_%ED%95%98%ED%9A%8C%EB%A7%88%EC%9D%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Korea-Andong-Hahoe.Village-02.jpg/500px-Korea-Andong-Hahoe.Village-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "울산",
+      "name": "대왕암공원",
+      "desc": "기암괴석과 소나무 숲이 어우러진 해안",
+      "kind": "해안절경",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%99%95%EC%95%94%EA%B3%B5%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KU-Dwa2.jpg/500px-KU-Dwa2.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "울산",
+      "name": "간절곶",
+      "desc": "한반도에서 가장 먼저 해가 뜨는 곳 중 하나",
+      "kind": "해안절경",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B0%84%EC%A0%88%EA%B3%B6",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg/500px-Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "울산",
+      "name": "태화강 국가정원",
+      "desc": "십리대숲과 꽃밭을 걷는 도심 정원",
+      "kind": "정원",
+      "source": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg/500px-%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "부산 하면 가장 먼저 떠오르는 대표 해변",
       "kind": "해변",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "해안 절경으로 이름난 부산의 대표 명승지",
       "kind": "해안절경",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "'부산의 마추픽추'로 불리는 언덕 마을",
       "kind": "마을",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/500px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "region": "부산",
@@ -69,35 +450,95 @@
       "name": "자갈치시장",
       "desc": "'오이소, 보이소, 사이소' 정겨운 부산 대표 시장",
       "kind": "시장",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "region": "강릉",
-      "name": "오죽헌",
-      "desc": "율곡 이이와 신사임당이 태어난 집",
-      "kind": "고택",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "region": "경남",
+      "name": "진주성",
+      "desc": "남강 위에 자리한 임진왜란 격전지 성곽",
+      "kind": "성곽",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A3%BC%EC%84%B1",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jinju_castle-Chosuk_gate.jpg/500px-Jinju_castle-Chosuk_gate.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "region": "강릉",
-      "name": "안목커피거리",
-      "desc": "바다를 마주한 카페거리로 유명한 해변",
-      "kind": "카페거리",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "region": "경남",
+      "name": "통영 동피랑",
+      "desc": "벽화 골목에서 항구 전망을 내려다보는 마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%ED%94%BC%EB%9E%91"
     },
     {
-      "region": "강릉",
-      "name": "주문진항",
-      "desc": "수산시장이 함께 있는 활기찬 동해안 항구",
-      "kind": "항구",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "region": "경남",
+      "name": "남해 독일마을",
+      "desc": "이국적인 주택과 바다 전망이 있는 마을",
+      "kind": "마을",
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%85%EC%9D%BC%EB%A7%88%EC%9D%84",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/German_Village_in_South_Korea_03.jpg/500px-German_Village_in_South_Korea_03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "region": "강릉",
-      "name": "강문해변",
-      "desc": "일출을 보기 좋은 강릉 중심부의 해변",
+      "region": "경남",
+      "name": "해인사",
+      "desc": "팔만대장경을 간직한 가야산 사찰",
+      "kind": "사찰",
+      "source": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9D%B8%EC%82%AC",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg/500px-%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "한라산",
+      "desc": "남한 최고봉, 정상의 백록담이 유명",
+      "kind": "산",
+      "source": "https://www.visitjeju.net/kr/detail/list?menuId=DOM_000001718002000000&cate1cd=cate0000000002&cate2cd=cate0000000009",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/500px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "성산일출봉",
+      "desc": "분화구 위에서 바라보는 해돋이 명소",
+      "kind": "오름",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/500px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "섭지코지",
+      "desc": "성산일출봉이 보이는 해안 절벽 산책길",
+      "kind": "해안절경",
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500343",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg/500px-%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "협재해수욕장",
+      "desc": "에메랄드빛 바다와 비양도가 보이는 해변",
       "kind": "해변",
-      "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063"
+      "source": "https://www.visitjeju.net/kr/detail/list?menuId=DOM_000001718002000000&cate1cd=cate0000000002&cate2cd=cate0000000009",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "천지연폭포",
+      "desc": "서귀포 도심 가까이 떨어지는 시원한 폭포",
+      "kind": "폭포",
+      "source": "https://jeju2026.icmda.net/wp-content/uploads/5_B_Jeju-Tourism-Guidebook-Korean.pdf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/500px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "용두암",
+      "desc": "용머리 모양의 바위, 공항 근처 해안 명소",
+      "kind": "해안절경",
+      "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/KOCIS_Jeju_Island_%285982717071%29.jpg/500px-KOCIS_Jeju_Island_%285982717071%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "region": "제주도",
+      "name": "우도",
+      "desc": "소를 닮은 섬, 자전거로 한 바퀴 돌기 좋아요",
+      "kind": "섬",
+      "source": "https://www.visitjeju.net/kr/detail/list?c=&menuId=DOM_000001718005000000",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Udo_%28satellite_image%29.jpg/500px-Udo_%28satellite_image%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ]
 }

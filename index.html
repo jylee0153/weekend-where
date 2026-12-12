@@ -3,19 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>주말 어디갈까</title>
+  <meta name="description" content="주말에 뭐 하고 놀지 모를 때, 지역을 고르면 갈 만한 곳을 알려 주는 앱">
+  <meta property="og:title" content="어디가지?">
+  <meta property="og:description" content="주말에 뭐 하고 놀지 모를 때, 지역을 고르면 갈 만한 곳을 알려 주는 앱">
+  <title>어디가지?</title>
+  <!-- 글꼴: 본문은 Pretendard(부드럽고 읽기 편한 고딕), 제목은 Noto Serif KR(고급스러운 명조) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <h1>주말 어디갈까</h1>
+      <div class="title-row">
+        <h1>어디가지?</h1>
+        <svg class="mark" viewBox="0 0 84 52" aria-hidden="true" focusable="false">
+          <path class="route" d="M2 46 C 18 50, 26 30, 44 36 S 60 30, 62 26"/>
+          <g class="bob">
+            <path class="pin" d="M64 3c-7 0-12 5-12 11.2C52 22.6 64 36 64 36s12-13.4 12-21.8C76 8 71 3 64 3z"/>
+            <circle class="pin-dot" cx="64" cy="14" r="4.6"/>
+          </g>
+          <path class="spark" d="M80 4l1.4 3.6L85 9l-3.6 1.4L80 14l-1.4-3.6L75 9l3.6-1.4z" transform="translate(-3 -3)"/>
+        </svg>
+      </div>
       <p class="intro">이번 주말, 뭐 하고 놀지 모르겠을 때</p>
     </div>
   </header>
 
   <main class="wrap">
-    <section aria-labelledby="region-title">
+    <section class="filters" aria-label="찾기 조건">
+      <div class="searchbar">
+        <input id="search" type="search" placeholder="장소나 종류로 검색 (예: 해변, 사찰, 시장)" aria-label="검색" autocomplete="off">
+        <button id="reset" type="button" class="reset" hidden>조건 지우기</button>
+      </div>
       <h2 id="region-title" class="section-title">지역을 골라 보세요</h2>
       <div id="regions" class="chips" role="group" aria-label="지역 선택"></div>
     </section>
@@ -28,8 +51,10 @@
 
   <footer class="wrap footer">
     <p>카드 아래 ‘출처 보기’에서 참고한 웹 페이지를 확인할 수 있어요.</p>
+    <p>사진은 위키미디어 공용(Wikimedia Commons)의 자유 이용 이미지예요. 저작자와 이용 조건은 각 장소의 위키백과 문서에서 볼 수 있어요.</p>
   </footer>
 
+  <script src="art.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
