@@ -105,6 +105,7 @@ main { padding: 28px 0 8px; }
   cursor: pointer;
   white-space: nowrap;
 }
+.section-title small { font-weight: 400; font-size: 0.8rem; color: var(--muted); margin-left: 4px; }
 .theme-group { margin-top: 18px; }
 .origin-title { margin-top: 22px; }
 .origin-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
