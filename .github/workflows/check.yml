@@ -1,0 +1,22 @@
+name: 데이터 검사
+
+# PR 을 올리거나 고칠 때마다, 그리고 main 에 합쳐질 때 데이터를 검사합니다.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-data:
+    name: 데이터 검사
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: places.json 검사
+        run: node scripts/check-data.js
