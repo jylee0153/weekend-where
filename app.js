@@ -198,12 +198,7 @@ function update() {
   renderFilters();
   resetEl.hidden = !anyFilter;
 
-  if (!anyFilter) {
-    cardsEl.replaceChildren();
-    setStatus("지역이나 테마를 고르거나, 검색해 보세요.");
-    return;
-  }
-
+  // 아무것도 고르지 않아도 전국 장소를 모두 보여 줘요. 조건은 좁혀 볼 때만 쓰면 돼요.
   const places = data.places.filter(matches);
   // 출발지가 있으면 가까운 곳부터 보여 줘요
   if (origin) {
@@ -214,7 +209,7 @@ function update() {
 
   const parts = [filter.region, ...Object.values(filter.themes)].filter(Boolean);
   if (filter.q) parts.push(`‘${searchEl.value.trim()}’`);
-  const label = parts.join(" · ");
+  const label = parts.length ? parts.join(" · ") : "전국";
 
   if (places.length === 0) {
     setStatus(`${label} 조건에 맞는 곳이 아직 없어요. 조건을 하나 줄여 보세요.`);
@@ -273,8 +268,7 @@ async function init() {
     originSelectEl.append(
       ...Object.keys(ORIGINS).map((n) => Object.assign(document.createElement("option"), { value: n, textContent: n }))
     );
-    renderFilters();
-    setStatus("지역이나 테마를 고르거나, 검색해 보세요.");
+    update(); // 처음부터 전국 장소를 보여 줘요
   } catch (err) {
     console.error(err);
     const fromFile = location.protocol === "file:";
