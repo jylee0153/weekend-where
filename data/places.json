@@ -25,7 +25,15 @@
       "desc": "서울을 대표하는 5대 고궁 가운데 한 곳",
       "kind": "궁궐",
       "source": "https://www.wikitree.co.kr/articles/1022222",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.5786,
+      "lng": 126.9772,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "서울",
@@ -33,7 +41,15 @@
       "desc": "서울 5대 고궁에 꼽히는 조선의 궁궐",
       "kind": "궁궐",
       "source": "https://www.wikitree.co.kr/articles/1022222",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.5795,
+      "lng": 126.9912,
+      "themes": [
+        "역사·문화",
+        "연인",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "서울",
@@ -41,7 +57,14 @@
       "desc": "서울을 대표하는 국립 박물관",
       "kind": "박물관",
       "source": "https://www.wikitree.co.kr/articles/1022222",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.5239,
+      "lng": 126.9805,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자"
+      ]
     },
     {
       "region": "서울",
@@ -49,14 +72,30 @@
       "desc": "서울 도심을 내려다보는 대표 전망 명소",
       "kind": "전망대",
       "source": "https://www.wikitree.co.kr/articles/1022222",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_Tower_%284394893276%29.jpg/500px-Seoul_Tower_%284394893276%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_Tower_%284394893276%29.jpg/500px-Seoul_Tower_%284394893276%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.5514,
+      "lng": 126.988,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "서울",
       "name": "한강공원",
       "desc": "한강변에서 산책과 휴식을 즐기는 공원",
       "kind": "공원",
-      "source": "https://www.wikitree.co.kr/articles/1022222"
+      "source": "https://www.wikitree.co.kr/articles/1022222",
+      "lat": 37.5284,
+      "lng": 126.9326,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "연인",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "경기",
@@ -64,7 +103,14 @@
       "desc": "정조가 쌓은 세계유산 성곽, 성벽 따라 걷기 좋아요",
       "kind": "성곽",
       "source": "https://ko.wikipedia.org/wiki/%EC%88%98%EC%9B%90_%ED%99%94%EC%84%B1",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bifyu_8.jpg/500px-Bifyu_8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bifyu_8.jpg/500px-Bifyu_8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.2722,
+      "lng": 127.0083,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "친구"
+      ]
     },
     {
       "region": "경기",
@@ -72,7 +118,16 @@
       "desc": "서울 근교 산길로 걷는 세계유산 산성",
       "kind": "산성",
       "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%ED%95%9C%EC%82%B0%EC%84%B1",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Namhanssanseong.JPG/500px-Namhanssanseong.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Namhanssanseong.JPG/500px-Namhanssanseong.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.478,
+      "lng": 127.1842,
+      "themes": [
+        "스트레스 풀기",
+        "역사·문화",
+        "친구",
+        "혼자",
+        "자연"
+      ]
     },
     {
       "region": "경기",
@@ -80,14 +135,30 @@
       "desc": "조선시대 마을을 그대로 옮겨 놓은 곳",
       "kind": "민속촌",
       "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%86%8D%EC%B4%8C",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/TightropewalkerKoreanFolkVillage.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/TightropewalkerKoreanFolkVillage.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "lat": 37.2592,
+      "lng": 127.1178,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "친구",
+        "액티비티"
+      ]
     },
     {
       "region": "경기",
       "name": "두물머리",
       "desc": "두 강이 만나는 곳, 새벽 물안개로 유명",
       "kind": "강변",
-      "source": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%AC%BC%EB%A8%B8%EB%A6%AC"
+      "source": "https://ko.wikipedia.org/wiki/%EB%91%90%EB%AC%BC%EB%A8%B8%EB%A6%AC",
+      "lat": 37.5442,
+      "lng": 127.3157,
+      "themes": [
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "인천",
@@ -95,7 +166,16 @@
       "desc": "바다 바람 쐬며 놀이시설을 즐기는 곳",
       "kind": "해변",
       "source": "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%AF%B8%EB%8F%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg/500px-%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg/500px-%EC%9B%94%EB%AF%B8%EB%8F%84_1947%EB%85%84.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.4755,
+      "lng": 126.5966,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "연인",
+        "액티비티"
+      ]
     },
     {
       "region": "인천",
@@ -103,7 +183,16 @@
       "desc": "짜장면의 고향, 붉은 거리와 골목 구경",
       "kind": "거리",
       "source": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%B2%9C_%EC%B0%A8%EC%9D%B4%EB%82%98%ED%83%80%EC%9A%B4",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinatown%2C_incheon_20230430_002.jpg/500px-Chinatown%2C_incheon_20230430_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chinatown%2C_incheon_20230430_002.jpg/500px-Chinatown%2C_incheon_20230430_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.4753,
+      "lng": 126.6177,
+      "themes": [
+        "먹으러",
+        "돈 쓰러",
+        "가족",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "인천",
@@ -111,7 +200,16 @@
       "desc": "역사 유적과 갯벌, 노을이 아름다운 섬",
       "kind": "섬",
       "source": "https://ko.wikipedia.org/wiki/%EA%B0%95%ED%99%94%EB%8F%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ganghwa1.jpg/500px-Ganghwa1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ganghwa1.jpg/500px-Ganghwa1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.7476,
+      "lng": 126.4878,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "인천",
@@ -119,7 +217,14 @@
       "desc": "싱싱한 해산물을 맛보는 수도권 어촌 포구",
       "kind": "포구",
       "source": "https://ko.wikipedia.org/wiki/%EC%86%8C%EB%9E%98%ED%8F%AC%EA%B5%AC",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sorae_History_Museum_191124005.jpg/500px-Sorae_History_Museum_191124005.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sorae_History_Museum_191124005.jpg/500px-Sorae_History_Museum_191124005.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.4005,
+      "lng": 126.7389,
+      "themes": [
+        "먹으러",
+        "가족",
+        "친구"
+      ]
     },
     {
       "region": "강원",
@@ -127,7 +232,14 @@
       "desc": "율곡 이이와 신사임당이 태어난 집",
       "kind": "고택",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/500px-Ojukheon_sarangchae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ojukheon_sarangchae.jpg/500px-Ojukheon_sarangchae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.7794,
+      "lng": 128.8781,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자"
+      ]
     },
     {
       "region": "강원",
@@ -135,7 +247,15 @@
       "desc": "바다를 마주한 카페거리로 유명한 해변",
       "kind": "카페거리",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg/500px-%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg/500px-%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80%2C_AM_%EB%A3%A8%ED%94%84%ED%83%91%EC%97%90%EC%84%9C_%EB%B3%B8_%ED%92%8D%EA%B2%BD.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.7712,
+      "lng": 128.9486,
+      "themes": [
+        "먹으러",
+        "친구",
+        "연인",
+        "힐링"
+      ]
     },
     {
       "region": "강원",
@@ -143,7 +263,14 @@
       "desc": "수산시장이 함께 있는 활기찬 동해안 항구",
       "kind": "항구",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangneung-map.png/500px-Gangneung-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangneung-map.png/500px-Gangneung-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.8932,
+      "lng": 128.8286,
+      "themes": [
+        "먹으러",
+        "가족",
+        "친구"
+      ]
     },
     {
       "region": "강원",
@@ -151,7 +278,15 @@
       "desc": "일출을 보기 좋은 강릉 중심부의 해변",
       "kind": "해변",
       "source": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=5063",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg/500px-%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg/500px-%EA%B0%95%EB%AC%B8%ED%95%B4%EB%B3%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.7889,
+      "lng": 128.9177,
+      "themes": [
+        "친구",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "강원",
@@ -159,7 +294,16 @@
       "desc": "사계절 절경을 품은 대한민국 대표 명산",
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%95%85%EC%82%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Korea_Seoraksan.jpg/500px-Korea_Seoraksan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Korea_Seoraksan.jpg/500px-Korea_Seoraksan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 38.1195,
+      "lng": 128.4656,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "자연",
+        "액티비티"
+      ]
     },
     {
       "region": "강원",
@@ -167,7 +311,15 @@
       "desc": "메타세쿼이아 길이 유명한 강 위의 섬",
       "kind": "섬",
       "source": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%9D%B4%EC%84%AC",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nami_island_winter.jpg/500px-Nami_island_winter.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nami_island_winter.jpg/500px-Nami_island_winter.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.7914,
+      "lng": 127.5251,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "충북",
@@ -175,7 +327,15 @@
       "desc": "남한강 위에 솟은 세 봉우리 명소",
       "kind": "경승",
       "source": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%8B%B4%EC%82%BC%EB%B4%89",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Korea-Danyang-Dodamsambong_3087-07.JPG/500px-Korea-Danyang-Dodamsambong_3087-07.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Korea-Danyang-Dodamsambong_3087-07.JPG/500px-Korea-Danyang-Dodamsambong_3087-07.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 37.0003,
+      "lng": 128.3439,
+      "themes": [
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "충북",
@@ -183,7 +343,15 @@
       "desc": "법주사를 품은 충북의 대표 명산",
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/%EC%86%8D%EB%A6%AC%EC%82%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg/500px-Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg/500px-Songnisan_as_seen_from_Cheonwangbong_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.542,
+      "lng": 127.833,
+      "themes": [
+        "가족",
+        "친구",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "충북",
@@ -191,7 +359,15 @@
       "desc": "대통령 별장이었던 호숫가 정원",
       "kind": "정원",
       "source": "https://ko.wikipedia.org/wiki/%EC%B2%AD%EB%82%A8%EB%8C%80",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG/500px-%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG/500px-%EC%B2%AD%EB%82%A8%EB%8C%80_%EB%B3%B8%EA%B4%80_%282%29.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.4633,
+      "lng": 127.4859,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "연인",
+        "힐링"
+      ]
     },
     {
       "region": "충남",
@@ -199,7 +375,15 @@
       "desc": "백제의 옛 성곽, 금강 풍경과 함께 걷기",
       "kind": "성곽",
       "source": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%82%B0%EC%84%B1",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg/500px-%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg/500px-%EA%B3%B5%EC%82%B0%EC%84%B1_%EA%B8%88%EC%84%9C%EB%A3%A8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.4633,
+      "lng": 127.1269,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "충남",
@@ -207,7 +391,16 @@
       "desc": "보령 머드축제로 유명한 서해 대표 해변",
       "kind": "해변",
       "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Korea-Boryeong-Daecheon_Beach-01.jpg/500px-Korea-Boryeong-Daecheon_Beach-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Korea-Boryeong-Daecheon_Beach-01.jpg/500px-Korea-Boryeong-Daecheon_Beach-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.3047,
+      "lng": 126.5129,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "연인",
+        "액티비티"
+      ]
     },
     {
       "region": "충남",
@@ -215,7 +408,15 @@
       "desc": "옛 돌담과 초가가 남은 아산의 전통마을",
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/%EC%99%B8%EC%95%94%EB%AF%BC%EC%86%8D%EB%A7%88%EC%9D%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Oeam_Folk_Village_2010.JPG/500px-Oeam_Folk_Village_2010.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Oeam_Folk_Village_2010.JPG/500px-Oeam_Folk_Village_2010.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.7306,
+      "lng": 127.0158,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "충남",
@@ -223,7 +424,15 @@
       "desc": "소나무 숲과 노을 해변이 좋은 서해 섬",
       "kind": "섬",
       "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%A9%B4%EB%8F%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Taean-map.png/500px-Taean-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Taean-map.png/500px-Taean-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.5,
+      "lng": 126.33,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "세종",
@@ -231,7 +440,15 @@
       "desc": "도심 한가운데 넓은 호수와 산책로",
       "kind": "공원",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%A2%85%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sejong_lake_park_190609_17.jpg/500px-Sejong_lake_park_190609_17.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sejong_lake_park_190609_17.jpg/500px-Sejong_lake_park_190609_17.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.4958,
+      "lng": 127.2662,
+      "themes": [
+        "가족",
+        "연인",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "세종",
@@ -239,7 +456,15 @@
       "desc": "실내 온실과 정원을 걷는 대형 수목원",
       "kind": "수목원",
       "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg/500px-%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg/500px-%EA%B5%AD%EB%A6%BD%EC%84%B8%EC%A2%85%EC%88%98%EB%AA%A9%EC%9B%901.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.4948,
+      "lng": 127.283,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "대전",
@@ -247,7 +472,15 @@
       "desc": "도심에서 만나는 큰 규모의 도시 수목원",
       "kind": "수목원",
       "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/ba/%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg/500px-%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/ko/thumb/b/ba/%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg/500px-%ED%95%9C%EB%B0%AD%EC%88%98%EB%AA%A9%EC%9B%90%28%EB%8F%99%ED%8E%B8%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.3695,
+      "lng": 127.3875,
+      "themes": [
+        "가족",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "대전",
@@ -255,14 +488,31 @@
       "desc": "호수 둘레길과 드라이브로 좋은 대형 호수",
       "kind": "호수",
       "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%AD%ED%98%B8",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Daecheong_Dam.jpg/500px-Daecheong_Dam.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Daecheong_Dam.jpg/500px-Daecheong_Dam.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.4759,
+      "lng": 127.4753,
+      "themes": [
+        "스트레스 풀기",
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "대전",
       "name": "계족산",
       "desc": "황톳길 맨발 걷기로 유명한 대전의 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B3%84%EC%A1%B1%EC%82%B0"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B3%84%EC%A1%B1%EC%82%B0",
+      "lat": 36.425,
+      "lng": 127.457,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "혼자",
+        "액티비티"
+      ]
     },
     {
       "region": "전북",
@@ -270,7 +520,17 @@
       "desc": "기와지붕 700여 채가 이어진 전통 마을",
       "kind": "한옥",
       "source": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%A3%BC_%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG/500px-%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG/500px-%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_%EC%A0%84%EA%B2%BD.JPG?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.815,
+      "lng": 127.153,
+      "themes": [
+        "먹으러",
+        "돈 쓰러",
+        "역사·문화",
+        "가족",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "전북",
@@ -278,7 +538,15 @@
       "desc": "바다와 산이 어우러진 서해안 절경",
       "kind": "해안절경",
       "source": "https://ko.wikipedia.org/wiki/%EB%B3%80%EC%82%B0%EB%B0%98%EB%8F%84%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg/500px-Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg/500px-Mt._Byeonsan_Peninsula_National_Park_-_panoramio.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.6809,
+      "lng": 126.5314,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "전북",
@@ -286,7 +554,15 @@
       "desc": "단풍 명소로 손꼽히는 전북의 산",
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/%EB%82%B4%EC%9E%A5%EC%82%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg/500px-%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg/500px-%EB%82%B4%EC%9E%A5%EC%82%B0_%EB%82%A8%EC%B0%BD%EA%B3%84%EA%B3%A1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.485,
+      "lng": 126.892,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "자연"
+      ]
     },
     {
       "region": "광주",
@@ -294,14 +570,31 @@
       "desc": "광주를 품은 산, 서석대 주상절리가 유명",
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/%EB%AC%B4%EB%93%B1%EC%82%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gwangju_Mudeungsan.jpg/500px-Gwangju_Mudeungsan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gwangju_Mudeungsan.jpg/500px-Gwangju_Mudeungsan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.134,
+      "lng": 126.988,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "혼자",
+        "자연",
+        "액티비티"
+      ]
     },
     {
       "region": "광주",
       "name": "국립아시아문화전당",
       "desc": "아시아 문화를 전시·공연으로 만나는 곳",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%95%84%EC%8B%9C%EC%95%84%EB%AC%B8%ED%99%94%EC%A0%84%EB%8B%B9"
+      "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EC%95%84%EC%8B%9C%EC%95%84%EB%AC%B8%ED%99%94%EC%A0%84%EB%8B%B9",
+      "lat": 35.1472,
+      "lng": 126.9207,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "연인",
+        "혼자"
+      ]
     },
     {
       "region": "광주",
@@ -309,7 +602,16 @@
       "desc": "근대 건물과 골목 카페가 어우러진 마을",
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/%EC%96%91%EB%A6%BC%EB%8F%99",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Namgu-gwangju-map.png/500px-Namgu-gwangju-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Namgu-gwangju-map.png/500px-Namgu-gwangju-map.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.138,
+      "lng": 126.9144,
+      "themes": [
+        "먹으러",
+        "역사·문화",
+        "친구",
+        "연인",
+        "혼자"
+      ]
     },
     {
       "region": "전남",
@@ -317,7 +619,16 @@
       "desc": "갈대밭과 철새를 만나는 대표 습지",
       "kind": "습지",
       "source": "https://ko.wikipedia.org/wiki/%EC%88%9C%EC%B2%9C%EB%A7%8C",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20181231_Suncheon_Bay_002.jpg/500px-20181231_Suncheon_Bay_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20181231_Suncheon_Bay_002.jpg/500px-20181231_Suncheon_Bay_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 34.8428,
+      "lng": 127.506,
+      "themes": [
+        "가족",
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "전남",
@@ -325,7 +636,15 @@
       "desc": "동백나무 숲이 이어지는 바다 위 작은 섬",
       "kind": "섬",
       "source": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%8F%99%EB%8F%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Yeosu_Odongdo_20180929_002.jpg/500px-Yeosu_Odongdo_20180929_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Yeosu_Odongdo_20180929_002.jpg/500px-Yeosu_Odongdo_20180929_002.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 34.7449,
+      "lng": 127.7637,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "전남",
@@ -333,7 +652,16 @@
       "desc": "대나무 숲길을 천천히 걷는 곳",
       "kind": "정원",
       "source": "https://ko.wikipedia.org/wiki/%EC%A3%BD%EB%85%B9%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Damyang_Jungnogwon_%281%29.jpg/500px-Damyang_Jungnogwon_%281%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Damyang_Jungnogwon_%281%29.jpg/500px-Damyang_Jungnogwon_%281%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.326,
+      "lng": 126.9859,
+      "themes": [
+        "가족",
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "전남",
@@ -341,7 +669,16 @@
       "desc": "끝없는 초록 차밭 풍경으로 유명한 곳",
       "kind": "정원",
       "source": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%84%B1%EA%B5%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Korea-Boseong-Green.tea-02.jpg/500px-Korea-Boseong-Green.tea-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Korea-Boseong-Green.tea-02.jpg/500px-Korea-Boseong-Green.tea-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 34.7656,
+      "lng": 127.093,
+      "themes": [
+        "가족",
+        "연인",
+        "혼자",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "대구",
@@ -349,7 +686,15 @@
       "desc": "대구 시민이 즐겨 찾는 사찰 많은 명산",
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/%ED%8C%94%EA%B3%B5%EC%82%B0",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg/500px-%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg/500px-%ED%8C%94%EA%B3%B5%EC%82%B0_%EA%B4%80%EB%B4%89_%EA%B2%BD%EC%B9%98%28%EA%B2%BD%EC%82%B0%EC%8B%9C_%EB%B0%A9%ED%96%A5%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.999,
+      "lng": 128.691,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "자연"
+      ]
     },
     {
       "region": "대구",
@@ -357,14 +702,29 @@
       "desc": "대구를 대표하는 전통시장, 먹거리 구경",
       "kind": "시장",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg/500px-10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg/500px-10%EA%B2%BD_%EC%84%9C%EB%AC%B8%EC%8B%9C%EC%9E%A5.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.8695,
+      "lng": 128.5813,
+      "themes": [
+        "먹으러",
+        "돈 쓰러",
+        "가족",
+        "친구"
+      ]
     },
     {
       "region": "대구",
       "name": "앞산",
       "desc": "도심에서 케이블카로 오르는 전망 좋은 산",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/%EC%95%9E%EC%82%B0_(%EB%8C%80%EA%B5%AC)"
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%9E%EC%82%B0_(%EB%8C%80%EA%B5%AC)",
+      "lat": 35.8283,
+      "lng": 128.5855,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "경북",
@@ -372,7 +732,15 @@
       "desc": "신라 불교 예술의 정수, 세계유산 사찰",
       "kind": "사찰",
       "source": "https://ko.wikipedia.org/wiki/%EB%B6%88%EA%B5%AD%EC%82%AC",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.7903,
+      "lng": 129.3319,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "경북",
@@ -380,7 +748,14 @@
       "desc": "1,300년 넘은 동양 최고(最古) 천문대",
       "kind": "유적",
       "source": "https://ko.wikipedia.org/wiki/%EC%B2%A8%EC%84%B1%EB%8C%80",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/500px-Cheomseongdae-1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cheomseongdae-1.jpg/500px-Cheomseongdae-1.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.8347,
+      "lng": 129.2192,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "연인"
+      ]
     },
     {
       "region": "경북",
@@ -388,7 +763,15 @@
       "desc": "낙동강이 감싸 도는 살아 있는 전통마을",
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%8F%99_%ED%95%98%ED%9A%8C%EB%A7%88%EC%9D%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Korea-Andong-Hahoe.Village-02.jpg/500px-Korea-Andong-Hahoe.Village-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Korea-Andong-Hahoe.Village-02.jpg/500px-Korea-Andong-Hahoe.Village-02.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 36.5381,
+      "lng": 128.5206,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "울산",
@@ -396,7 +779,15 @@
       "desc": "기암괴석과 소나무 숲이 어우러진 해안",
       "kind": "해안절경",
       "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%99%95%EC%95%94%EA%B3%B5%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KU-Dwa2.jpg/500px-KU-Dwa2.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KU-Dwa2.jpg/500px-KU-Dwa2.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.4924,
+      "lng": 129.4394,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "연인",
+        "자연"
+      ]
     },
     {
       "region": "울산",
@@ -404,7 +795,15 @@
       "desc": "한반도에서 가장 먼저 해가 뜨는 곳 중 하나",
       "kind": "해안절경",
       "source": "https://ko.wikipedia.org/wiki/%EA%B0%84%EC%A0%88%EA%B3%B6",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg/500px-Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg/500px-Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.3597,
+      "lng": 129.3616,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "울산",
@@ -412,7 +811,15 @@
       "desc": "십리대숲과 꽃밭을 걷는 도심 정원",
       "kind": "정원",
       "source": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg/500px-%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg/500px-%ED%83%9C%ED%99%94%EA%B0%95_%EA%B5%AD%EA%B0%80%EC%A0%95%EC%9B%90.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.5487,
+      "lng": 129.2912,
+      "themes": [
+        "가족",
+        "연인",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "부산",
@@ -420,7 +827,16 @@
       "desc": "부산 하면 가장 먼저 떠오르는 대표 해변",
       "kind": "해변",
       "source": "https://www.wikitree.co.kr/articles/393423",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.1608,
+      "lng": 129.1639,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "친구",
+        "연인",
+        "액티비티"
+      ]
     },
     {
       "region": "부산",
@@ -428,7 +844,15 @@
       "desc": "해안 절경으로 이름난 부산의 대표 명승지",
       "kind": "해안절경",
       "source": "https://www.wikitree.co.kr/articles/393423",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.0536,
+      "lng": 129.0858,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "연인",
+        "자연"
+      ]
     },
     {
       "region": "부산",
@@ -436,14 +860,30 @@
       "desc": "'부산의 마추픽추'로 불리는 언덕 마을",
       "kind": "마을",
       "source": "https://www.wikitree.co.kr/articles/393423",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/500px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg/500px-Gamcheon_Colored_Houses%2C_Busan%2C_Korea.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.0975,
+      "lng": 129.0105,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "친구",
+        "연인"
+      ]
     },
     {
       "region": "부산",
       "name": "송도해수욕장",
       "desc": "대한민국 제1호 해수욕장, 해상케이블카 명소",
       "kind": "해변",
-      "source": "https://www.wikitree.co.kr/articles/393423"
+      "source": "https://www.wikitree.co.kr/articles/393423",
+      "lat": 35.0763,
+      "lng": 129.0178,
+      "themes": [
+        "스트레스 풀기",
+        "가족",
+        "연인",
+        "힐링"
+      ]
     },
     {
       "region": "부산",
@@ -451,7 +891,15 @@
       "desc": "'오이소, 보이소, 사이소' 정겨운 부산 대표 시장",
       "kind": "시장",
       "source": "https://www.wikitree.co.kr/articles/393423",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.0967,
+      "lng": 129.03,
+      "themes": [
+        "먹으러",
+        "돈 쓰러",
+        "가족",
+        "친구"
+      ]
     },
     {
       "region": "경남",
@@ -459,14 +907,28 @@
       "desc": "남강 위에 자리한 임진왜란 격전지 성곽",
       "kind": "성곽",
       "source": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A3%BC%EC%84%B1",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jinju_castle-Chosuk_gate.jpg/500px-Jinju_castle-Chosuk_gate.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jinju_castle-Chosuk_gate.jpg/500px-Jinju_castle-Chosuk_gate.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.19,
+      "lng": 128.0733,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자"
+      ]
     },
     {
       "region": "경남",
       "name": "통영 동피랑",
       "desc": "벽화 골목에서 항구 전망을 내려다보는 마을",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%ED%94%BC%EB%9E%91"
+      "source": "https://ko.wikipedia.org/wiki/%EB%8F%99%ED%94%BC%EB%9E%91",
+      "lat": 34.8475,
+      "lng": 128.4287,
+      "themes": [
+        "친구",
+        "연인",
+        "힐링"
+      ]
     },
     {
       "region": "경남",
@@ -474,7 +936,15 @@
       "desc": "이국적인 주택과 바다 전망이 있는 마을",
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/%EB%8F%85%EC%9D%BC%EB%A7%88%EC%9D%84",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/German_Village_in_South_Korea_03.jpg/500px-German_Village_in_South_Korea_03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/German_Village_in_South_Korea_03.jpg/500px-German_Village_in_South_Korea_03.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 34.7753,
+      "lng": 128.0409,
+      "themes": [
+        "먹으러",
+        "가족",
+        "연인",
+        "힐링"
+      ]
     },
     {
       "region": "경남",
@@ -482,7 +952,15 @@
       "desc": "팔만대장경을 간직한 가야산 사찰",
       "kind": "사찰",
       "source": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9D%B8%EC%82%AC",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg/500px-%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg/500px-%ED%95%9C%EA%B5%AD_%EB%AC%B8%ED%99%94_%EC%97%AC%ED%96%89_%EC%9D%8C%EC%8B%9D_%ED%95%B4%EC%9D%B8%EC%82%AC003.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 35.8011,
+      "lng": 128.0983,
+      "themes": [
+        "역사·문화",
+        "가족",
+        "혼자",
+        "힐링"
+      ]
     },
     {
       "region": "제주도",
@@ -490,7 +968,16 @@
       "desc": "남한 최고봉, 정상의 백록담이 유명",
       "kind": "산",
       "source": "https://www.visitjeju.net/kr/detail/list?menuId=DOM_000001718002000000&cate1cd=cate0000000002&cate2cd=cate0000000009",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/500px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg/500px-KOCIS_Halla_Mountain_in_Jeju-do_%286387785543%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.3617,
+      "lng": 126.5292,
+      "themes": [
+        "스트레스 풀기",
+        "친구",
+        "혼자",
+        "자연",
+        "액티비티"
+      ]
     },
     {
       "region": "제주도",
@@ -498,7 +985,15 @@
       "desc": "분화구 위에서 바라보는 해돋이 명소",
       "kind": "오름",
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/500px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg/500px-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89_%EC%B2%9C%EC%97%B0%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD_2019%EB%85%84_%EC%B4%AC%EC%98%81%28%EC%B6%9C%EC%B2%98_%EB%AC%B8%ED%99%94%EC%9E%AC%EC%B2%AD_%EB%8C%80%EB%B3%80%EC%9D%B8%EC%8B%A4%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.4585,
+      "lng": 126.9423,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "제주도",
@@ -506,7 +1001,15 @@
       "desc": "성산일출봉이 보이는 해안 절벽 산책길",
       "kind": "해안절경",
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500343",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg/500px-%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg/500px-%EC%A0%9C%EC%A3%BC%EB%8F%84_%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80.jpeg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.424,
+      "lng": 126.9306,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "제주도",
@@ -514,7 +1017,16 @@
       "desc": "에메랄드빛 바다와 비양도가 보이는 해변",
       "kind": "해변",
       "source": "https://www.visitjeju.net/kr/detail/list?menuId=DOM_000001718002000000&cate1cd=cate0000000002&cate2cd=cate0000000009",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.3943,
+      "lng": 126.2397,
+      "themes": [
+        "가족",
+        "친구",
+        "연인",
+        "힐링",
+        "액티비티"
+      ]
     },
     {
       "region": "제주도",
@@ -522,7 +1034,15 @@
       "desc": "서귀포 도심 가까이 떨어지는 시원한 폭포",
       "kind": "폭포",
       "source": "https://jeju2026.icmda.net/wp-content/uploads/5_B_Jeju-Tourism-Guidebook-Korean.pdf",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/500px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg/500px-Korea-Jeju-Cheonjiyeon_Waterfall-01.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.2469,
+      "lng": 126.5544,
+      "themes": [
+        "가족",
+        "연인",
+        "힐링",
+        "자연"
+      ]
     },
     {
       "region": "제주도",
@@ -530,7 +1050,14 @@
       "desc": "용머리 모양의 바위, 공항 근처 해안 명소",
       "kind": "해안절경",
       "source": "https://www.jeju.com/blog/spots-jeju-attractions-by-region",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/KOCIS_Jeju_Island_%285982717071%29.jpg/500px-KOCIS_Jeju_Island_%285982717071%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/KOCIS_Jeju_Island_%285982717071%29.jpg/500px-KOCIS_Jeju_Island_%285982717071%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.5163,
+      "lng": 126.512,
+      "themes": [
+        "가족",
+        "친구",
+        "자연"
+      ]
     },
     {
       "region": "제주도",
@@ -538,7 +1065,39 @@
       "desc": "소를 닮은 섬, 자전거로 한 바퀴 돌기 좋아요",
       "kind": "섬",
       "source": "https://www.visitjeju.net/kr/detail/list?c=&menuId=DOM_000001718005000000",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Udo_%28satellite_image%29.jpg/500px-Udo_%28satellite_image%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Udo_%28satellite_image%29.jpg/500px-Udo_%28satellite_image%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "lat": 33.5053,
+      "lng": 126.9558,
+      "themes": [
+        "가족",
+        "친구",
+        "연인",
+        "자연",
+        "액티비티"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "title": "누구와 가요?",
+      "themes": [
+        "가족",
+        "친구",
+        "연인",
+        "혼자"
+      ]
+    },
+    {
+      "title": "어떤 여행이 좋아요?",
+      "themes": [
+        "힐링",
+        "스트레스 풀기",
+        "먹으러",
+        "돈 쓰러",
+        "역사·문화",
+        "자연",
+        "액티비티"
+      ]
     }
   ]
 }
