@@ -1,12 +1,12 @@
 :root {
-  --blue-900: #0b3a8c;
-  --blue-700: #1553c7;
-  --blue-600: #1d63e0;
-  --blue-100: #e3eeff;
-  --blue-50: #f3f8ff;
-  --ink: #17233b;
-  --muted: #5a6882;
-  --line: #d5e0f3;
+  --brand-900: #14532d;
+  --brand-700: #166534;
+  --brand-600: #15803d;
+  --brand-100: #dcfce7;
+  --brand-50: #f0fdf4;
+  --ink: #14281c;
+  --muted: #55675b;
+  --line: #cfe3d6;
   --radius: 14px;
 }
 
@@ -16,7 +16,7 @@ body {
   margin: 0;
   font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
   color: var(--ink);
-  background: var(--blue-50);
+  background: var(--brand-50);
   line-height: 1.6;
 }
 
@@ -27,7 +27,7 @@ body {
 
 /* 맨 위 소개 영역 */
 .hero {
-  background: linear-gradient(135deg, var(--blue-700), var(--blue-600));
+  background: linear-gradient(135deg, var(--brand-700), var(--brand-600));
   color: #fff;
   padding: 44px 0 36px;
 }
@@ -47,7 +47,7 @@ main { padding: 28px 0 8px; }
 .section-title {
   margin: 0 0 12px;
   font-size: 1.05rem;
-  color: var(--blue-900);
+  color: var(--brand-900);
 }
 
 /* 지역 선택 버튼 */
@@ -60,22 +60,22 @@ main { padding: 28px 0 8px; }
   font: inherit;
   font-weight: 600;
   padding: 10px 20px;
-  border: 1.5px solid var(--blue-600);
+  border: 1.5px solid var(--brand-600);
   border-radius: 999px;
   background: #fff;
-  color: var(--blue-700);
+  color: var(--brand-700);
   cursor: pointer;
   transition: background 0.15s, color 0.15s, transform 0.1s;
 }
-.chip:hover { background: var(--blue-100); }
+.chip:hover { background: var(--brand-100); }
 .chip:active { transform: scale(0.97); }
 .chip[aria-pressed="true"] {
-  background: var(--blue-600);
+  background: var(--brand-600);
   color: #fff;
 }
 .chip:focus-visible,
 .card a:focus-visible {
-  outline: 3px solid var(--blue-900);
+  outline: 3px solid var(--brand-900);
   outline-offset: 2px;
 }
 
@@ -101,22 +101,22 @@ main { padding: 28px 0 8px; }
   padding: 18px;
   background: #fff;
   border: 1px solid var(--line);
-  border-top: 4px solid var(--blue-600);
+  border-top: 4px solid var(--brand-600);
   border-radius: var(--radius);
-  box-shadow: 0 2px 8px rgba(21, 83, 199, 0.07);
+  box-shadow: 0 2px 8px rgba(21, 128, 61, 0.08);
 }
 .card h3 {
   margin: 0;
   font-size: 1.15rem;
-  color: var(--blue-900);
+  color: var(--brand-900);
 }
 .kind {
   align-self: flex-start;
   padding: 2px 10px;
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--blue-700);
-  background: var(--blue-100);
+  color: var(--brand-700);
+  background: var(--brand-100);
   border-radius: 999px;
 }
 .card p {
@@ -127,7 +127,7 @@ main { padding: 28px 0 8px; }
 .card a {
   align-self: flex-start;
   font-size: 0.88rem;
-  color: var(--blue-700);
+  color: var(--brand-700);
 }
 
 .footer {
